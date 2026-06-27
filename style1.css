@@ -1,0 +1,57 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f0;
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    background-color: rgb(227, 236, 231);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto;
+}
+.container-1{
+    background-color: rgb(235, 224, 224);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #4caf50; /* Green color for emphasis */
+    font-family:cursive;
+}
+h2 {
+    color: #fa0911; /* Green color for emphasis */
+}
+
+p {
+    color: #333;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+a {
+    color: #3498db; /* Blue color for links */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.gif {
+    width: 50%; /* Set the width to 100% to cover the container */
+    height: auto; /* Maintain the aspect ratio */
+}
+.gif-1{
+    width: 70%; /* Set the width to 100% to cover the container */
+    height: auto; /* Maintain the aspect ratio */
+}
+
